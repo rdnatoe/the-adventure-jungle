@@ -13,3 +13,5 @@ Thumbs.db
 # OAuth scope. To enable GitHub Actions CI later: `gh auth refresh -s workflow`,
 # delete this line, then commit .github/.
 .github/
+
+.vercel
