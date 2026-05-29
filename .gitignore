@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.vite/
+*.local
+.DS_Store
+Thumbs.db
+*.log
+
+# Excluded from the initial push: the active GitHub account lacks the 'workflow'
+# OAuth scope. To enable GitHub Actions CI later: `gh auth refresh -s workflow`,
+# delete this line, then commit .github/.
+.github/

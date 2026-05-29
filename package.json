@@ -1,0 +1,30 @@
+{
+  "name": "the-adventure-jungle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The Adventure Jungle — a colorful 2D side-scroller for children 6-10. Help Tiny Legs reach the Queen Spider.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "e2e": "playwright test",
+    "e2e:install": "playwright install chromium"
+  },
+  "dependencies": {
+    "phaser": "^3.88.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.19.19",
+    "@vitest/coverage-v8": "^3.1.0",
+    "happy-dom": "^17.4.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0",
+    "vitest": "^3.1.0"
+  }
+}
